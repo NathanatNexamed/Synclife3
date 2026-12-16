@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -23,33 +22,20 @@ body {
   --mist: #f3f8f6;
   --line: #d9e5e1;
   --danger: #9f2f2f;
-
   position: relative;
   isolation: isolate;
   overflow: hidden;
   min-height: 100vh;
   padding-bottom: 52px;
   color: var(--ink);
-  background: linear-gradient(
-    145deg,
-    #f4faf7 0%,
-    #ffffff 48%,
-    #eef7f3 100%
-  );
-  font-family: Inter, "Avenir Next", Avenir,
-    Montserrat, Arial, sans-serif;
+  background: linear-gradient(145deg,#f4faf7 0%,#ffffff 48%,#eef7f3 100%);
+  font-family: Inter,"Avenir Next",Avenir,Montserrat,Arial,sans-serif;
   font-size: 15px;
   line-height: 1.55;
 }
 
-#sync-rx-app,
-#sync-rx-app * {
-  box-sizing: border-box;
-}
-
-#sync-rx-app [hidden] {
-  display: none !important;
-}
+#sync-rx-app, #sync-rx-app * { box-sizing: border-box; }
+#sync-rx-app [hidden] { display: none !important; }
 
 #sync-rx-app .sync-bg {
   position: absolute;
@@ -108,7 +94,7 @@ body {
 }
 
 #sync-rx-app .sync-shell {
-  width: min(1040px, calc(100% - 32px));
+  width: min(1040px,calc(100% - 32px));
   margin: 0 auto;
   background: rgba(255,255,255,.97);
   border: 1px solid rgba(15,79,85,.09);
@@ -120,9 +106,7 @@ body {
   padding: 46px clamp(24px,6vw,72px) 44px;
 }
 
-#sync-rx-app h1,
-#sync-rx-app h2,
-#sync-rx-app h3 {
+#sync-rx-app h1, #sync-rx-app h2, #sync-rx-app h3 {
   color: var(--midnight);
   line-height: 1.13;
   margin: 0;
@@ -135,19 +119,9 @@ body {
   font-weight: 800;
 }
 
-#sync-rx-app h2 {
-  font-size: 21px;
-  font-weight: 800;
-}
-
-#sync-rx-app h3 {
-  font-size: 18px;
-  font-weight: 800;
-}
-
-#sync-rx-app p {
-  margin: 0;
-}
+#sync-rx-app h2 { font-size: 21px; font-weight: 800; }
+#sync-rx-app h3 { font-size: 18px; font-weight: 800; }
+#sync-rx-app p { margin: 0; }
 
 #sync-rx-app .sync-eyebrow {
   color: var(--midnight);
@@ -170,9 +144,7 @@ body {
   background: var(--line);
 }
 
-#sync-rx-app .sync-section-title {
-  margin-bottom: 9px;
-}
+#sync-rx-app .sync-section-title { margin-bottom: 9px; }
 
 #sync-rx-app .sync-section-intro {
   color: var(--muted);
@@ -190,21 +162,14 @@ body {
   grid-template-columns: repeat(2,minmax(0,1fr));
 }
 
-#sync-rx-app label,
-#sync-rx-app legend {
+#sync-rx-app label, #sync-rx-app legend {
   color: var(--charcoal);
   font-size: 14px;
   font-weight: 750;
 }
 
-#sync-rx-app .sync-field {
-  display: block;
-  min-width: 0;
-}
-
-#sync-rx-app .sync-required {
-  color: var(--midnight);
-}
+#sync-rx-app .sync-field { display: block; min-width: 0; }
+#sync-rx-app .sync-required { color: var(--midnight); }
 
 #sync-rx-app input:not([type="checkbox"]):not([type="radio"]),
 #sync-rx-app textarea {
@@ -219,18 +184,13 @@ body {
   outline: none;
   font: inherit;
   font-weight: 500;
-  transition: border-color .15s, box-shadow .15s;
+  transition: border-color .15s,box-shadow .15s;
 }
 
-#sync-rx-app textarea {
-  min-height: 92px;
-  resize: vertical;
-}
+#sync-rx-app textarea { min-height: 92px; resize: vertical; }
 
 #sync-rx-app input::placeholder,
-#sync-rx-app textarea::placeholder {
-  color: #879795;
-}
+#sync-rx-app textarea::placeholder { color: #879795; }
 
 #sync-rx-app input:focus,
 #sync-rx-app textarea:focus {
@@ -270,9 +230,7 @@ body {
   font-weight: 600;
 }
 
-#sync-rx-app .sync-rx-card .sync-field {
-  margin-bottom: 20px;
-}
+#sync-rx-app .sync-rx-card .sync-field { margin-bottom: 20px; }
 
 #sync-rx-app fieldset {
   min-width: 0;
@@ -281,9 +239,7 @@ body {
   margin: 0;
 }
 
-#sync-rx-app legend {
-  margin-bottom: 12px;
-}
+#sync-rx-app legend { margin-bottom: 12px; }
 
 #sync-rx-app .sync-choice-row {
   display: grid;
@@ -291,8 +247,7 @@ body {
   gap: 10px;
 }
 
-#sync-rx-app .sync-choice,
-#sync-rx-app .sync-check {
+#sync-rx-app .sync-choice, #sync-rx-app .sync-check {
   display: flex;
   align-items: flex-start;
   gap: 10px;
@@ -305,9 +260,7 @@ body {
   font-weight: 650;
 }
 
-#sync-rx-app .sync-choice {
-  min-height: 68px;
-}
+#sync-rx-app .sync-choice { min-height: 68px; }
 
 #sync-rx-app .sync-choice:hover,
 #sync-rx-app .sync-check:hover {
@@ -376,10 +329,7 @@ body {
   box-shadow: 0 8px 18px rgba(15,79,85,.16);
 }
 
-#sync-rx-app .sync-btn:disabled {
-  opacity: .6;
-  cursor: wait;
-}
+#sync-rx-app .sync-btn:disabled { opacity: .6; cursor: wait; }
 
 #sync-rx-app .sync-footer-note {
   color: var(--muted);
@@ -443,69 +393,39 @@ body {
 }
 
 @media(max-width:620px) {
-  #sync-rx-app .sync-header {
-    padding: 20px 18px 14px;
-  }
-  #sync-rx-app .sync-header-meta {
-    display: none;
-  }
-  #sync-rx-app .sync-brand-logo {
-    max-width: 185px;
-    max-height: 56px;
-  }
-  #sync-rx-app .sync-shell {
-    width: calc(100% - 16px);
-    border-radius: 16px;
-  }
-  #sync-rx-app .sync-content {
-    padding: 32px 18px 27px;
-  }
+  #sync-rx-app .sync-header { padding: 20px 18px 14px; }
+  #sync-rx-app .sync-header-meta { display: none; }
+  #sync-rx-app .sync-brand-logo { max-width: 185px; max-height: 56px; }
+  #sync-rx-app .sync-shell { width: calc(100% - 16px); border-radius: 16px; }
+  #sync-rx-app .sync-content { padding: 32px 18px 27px; }
   #sync-rx-app .sync-grid-2,
-  #sync-rx-app .sync-choice-row {
-    grid-template-columns: 1fr;
-  }
-  #sync-rx-app .sync-rx-card {
-    padding: 18px;
-  }
-  #sync-rx-app .sync-btn {
-    width: 100%;
-  }
+  #sync-rx-app .sync-choice-row { grid-template-columns: 1fr; }
+  #sync-rx-app .sync-rx-card { padding: 18px; }
+  #sync-rx-app .sync-btn { width: 100%; }
 }
 </style>
 </head>
 
 <body>
-
 <div id="sync-rx-app">
-
   <div class="sync-bg sync-bg-one"></div>
   <div class="sync-bg sync-bg-two"></div>
 
   <header class="sync-header">
     <div class="sync-brand">
-      <img
-        class="sync-brand-logo"
+      <img class="sync-brand-logo"
         src="https://assets.cdn.filesafe.space/z85Y4tKRPRddv16dW0Gr/media/6abfdb7cf30b488137b57936.svg"
-        alt="SYNC Life"
-        loading="eager"
-        decoding="async"
-      >
+        alt="SYNC Life" loading="eager" decoding="async">
     </div>
-
     <span class="sync-header-meta">Patient Services</span>
   </header>
 
   <main class="sync-shell">
     <div class="sync-content">
-
       <div id="sync-rx-form-view">
 
-        <div class="sync-eyebrow">
-          PRESCRIPTION SERVICES
-        </div>
-
+        <div class="sync-eyebrow">PRESCRIPTION SERVICES</div>
         <h1>Prescription refill request</h1>
-
         <p class="sync-lead">
           Complete the form below to request a refill.
           Our team will review your request and contact
@@ -514,10 +434,7 @@ body {
 
         <form id="sync-rx-form" novalidate>
 
-          <h2 class="sync-section-title">
-            Your information
-          </h2>
-
+          <h2 class="sync-section-title">Your information</h2>
           <p class="sync-section-intro">
             Please enter the contact information
             associated with your patient profile.
@@ -526,59 +443,39 @@ body {
           <div class="sync-grid sync-grid-2">
             <label class="sync-field">
               First name *
-              <input name="first"
-                     type="text"
-                     placeholder="First name"
-                     autocomplete="given-name"
-                     required>
+              <input name="first" type="text" placeholder="First name"
+                autocomplete="given-name" required>
             </label>
-
             <label class="sync-field">
               Last name *
-              <input name="last"
-                     type="text"
-                     placeholder="Last name"
-                     autocomplete="family-name"
-                     required>
+              <input name="last" type="text" placeholder="Last name"
+                autocomplete="family-name" required>
             </label>
           </div>
 
           <div class="sync-grid sync-grid-2">
             <label class="sync-field">
               Phone *
-              <input name="phone"
-                     type="tel"
-                     placeholder="(555) 000-0000"
-                     autocomplete="tel"
-                     required>
+              <input name="phone" type="tel" placeholder="(555) 000-0000"
+                autocomplete="tel" required>
             </label>
-
             <label class="sync-field">
               Email *
-              <input name="email"
-                     type="email"
-                     placeholder="you@example.com"
-                     autocomplete="email"
-                     required>
+              <input name="email" type="email" placeholder="you@example.com"
+                autocomplete="email" required>
             </label>
           </div>
 
           <div class="sync-grid sync-grid-2">
             <label class="sync-field">
               Date of birth *
-              <input name="date_of_birth"
-                     type="date"
-                     autocomplete="bday"
-                     required>
+              <input name="date_of_birth" type="date"
+                autocomplete="bday" required>
             </label>
           </div>
 
           <div class="sync-divider"></div>
-
-          <h2 class="sync-section-title">
-            Prescriptions to refill
-          </h2>
-
+          <h2 class="sync-section-title">Prescriptions to refill</h2>
           <p class="sync-section-intro">
             Enter up to three prescriptions and select
             how you'd like to receive each one.
@@ -590,39 +487,23 @@ body {
               <h3>Prescription #1 *</h3>
               <span class="sync-rx-number">01 / 03</span>
             </div>
-
             <label class="sync-field">
               Prescription name or details
               <textarea name="prescription_1"
-                        placeholder="Enter the prescription you'd like refilled"
-                        required></textarea>
+                placeholder="Enter the prescription you'd like refilled"
+                required></textarea>
             </label>
-
             <fieldset data-rx-choice="1">
               <legend>Please choose one *</legend>
-
               <div class="sync-choice-row">
-
                 <label class="sync-choice">
-                  <input type="radio"
-                         name="prescription_1_choice"
-                         value="pickup">
-                  <span>
-                    I will pick up my prescription
-                    at SYNC or my local pharmacy.
-                  </span>
+                  <input type="radio" name="prescription_1_choice" value="pickup">
+                  <span>I will pick up my prescription at SYNC or my local pharmacy.</span>
                 </label>
-
                 <label class="sync-choice">
-                  <input type="radio"
-                         name="prescription_1_choice"
-                         value="shipping">
-                  <span>
-                    Ship my prescription to
-                    the address below.
-                  </span>
+                  <input type="radio" name="prescription_1_choice" value="shipping">
+                  <span>Ship my prescription to the address below.</span>
                 </label>
-
               </div>
             </fieldset>
           </section>
@@ -633,38 +514,22 @@ body {
               <h3>Prescription #2</h3>
               <span class="sync-optional">Optional</span>
             </div>
-
             <label class="sync-field">
               Prescription name or details
               <textarea name="prescription_2"
-                        placeholder="Enter another prescription, if needed"></textarea>
+                placeholder="Enter another prescription, if needed"></textarea>
             </label>
-
             <fieldset data-rx-choice="2">
               <legend>Please choose one</legend>
-
               <div class="sync-choice-row">
-
                 <label class="sync-choice">
-                  <input type="radio"
-                         name="prescription_2_choice"
-                         value="pickup">
-                  <span>
-                    I will pick up my prescription
-                    at SYNC or my local pharmacy.
-                  </span>
+                  <input type="radio" name="prescription_2_choice" value="pickup">
+                  <span>I will pick up my prescription at SYNC or my local pharmacy.</span>
                 </label>
-
                 <label class="sync-choice">
-                  <input type="radio"
-                         name="prescription_2_choice"
-                         value="shipping">
-                  <span>
-                    Ship my prescription to
-                    the address below.
-                  </span>
+                  <input type="radio" name="prescription_2_choice" value="shipping">
+                  <span>Ship my prescription to the address below.</span>
                 </label>
-
               </div>
             </fieldset>
           </section>
@@ -675,61 +540,38 @@ body {
               <h3>Prescription #3</h3>
               <span class="sync-optional">Optional</span>
             </div>
-
             <label class="sync-field">
               Prescription name or details
               <textarea name="prescription_3"
-                        placeholder="Enter another prescription, if needed"></textarea>
+                placeholder="Enter another prescription, if needed"></textarea>
             </label>
-
             <fieldset data-rx-choice="3">
               <legend>Please choose one</legend>
-
               <div class="sync-choice-row">
-
                 <label class="sync-choice">
-                  <input type="radio"
-                         name="prescription_3_choice"
-                         value="pickup">
-                  <span>
-                    I will pick up my prescription
-                    at SYNC or my local pharmacy.
-                  </span>
+                  <input type="radio" name="prescription_3_choice" value="pickup">
+                  <span>I will pick up my prescription at SYNC or my local pharmacy.</span>
                 </label>
-
                 <label class="sync-choice">
-                  <input type="radio"
-                         name="prescription_3_choice"
-                         value="shipping">
-                  <span>
-                    Ship my prescription to
-                    the address below.
-                  </span>
+                  <input type="radio" name="prescription_3_choice" value="shipping">
+                  <span>Ship my prescription to the address below.</span>
                 </label>
-
               </div>
             </fieldset>
           </section>
 
           <!-- PREFERRED PHARMACY -->
           <div class="sync-divider"></div>
-
-          <h2 class="sync-section-title">
-            Preferred pharmacy
-          </h2>
-
+          <h2 class="sync-section-title">Preferred pharmacy</h2>
           <p class="sync-section-intro">
-            Please provide the name of your
-            preferred pharmacy.
+            Please provide the name of your preferred pharmacy.
           </p>
 
           <div class="sync-grid">
             <label class="sync-field">
               Preferred pharmacy name *
-              <input name="preferred_pharmacy"
-                     type="text"
-                     placeholder="Example: CVS, Walgreens, or SYNC"
-                     required>
+              <input name="preferred_pharmacy" type="text"
+                placeholder="Example: CVS, Walgreens, or SYNC" required>
             </label>
           </div>
 
@@ -738,79 +580,58 @@ body {
             <label class="sync-field">
               Requested Changes to Rx or Staff Notes
               <span class="sync-optional">(optional)</span>
-              <textarea
-                name="requested_changes_to_rx_or_staff_notes"
+              <textarea name="requested_changes_to_rx_or_staff_notes"
                 placeholder="Any changes to your prescription or notes for our staff?"></textarea>
             </label>
           </div>
 
           <!-- SHIPPING ADDRESS -->
           <div class="sync-divider"></div>
-
-          <h2 class="sync-section-title">
-            Shipping address
-          </h2>
-
+          <h2 class="sync-section-title">Shipping address</h2>
           <p class="sync-section-intro">
-            Required only if you're having at least
-            one prescription shipped.
+            Required only if you're having at least one prescription shipped.
           </p>
 
           <div class="sync-grid">
             <label class="sync-field">
               Street address
-              <input name="address"
-                     type="text"
-                     placeholder="Street address"
-                     autocomplete="street-address">
+              <input name="address" type="text" placeholder="Street address"
+                autocomplete="street-address">
             </label>
           </div>
 
           <div class="sync-grid sync-grid-2">
             <label class="sync-field">
               City
-              <input name="city"
-                     type="text"
-                     placeholder="City"
-                     autocomplete="address-level2">
+              <input name="city" type="text" placeholder="City"
+                autocomplete="address-level2">
             </label>
-
             <label class="sync-field">
               State
-              <input name="state"
-                     type="text"
-                     placeholder="State"
-                     autocomplete="address-level1">
+              <input name="state" type="text" placeholder="State"
+                autocomplete="address-level1">
             </label>
           </div>
 
           <div class="sync-grid sync-grid-2">
             <label class="sync-field">
               Postal code
-              <input name="postal_code"
-                     type="text"
-                     placeholder="ZIP or postal code"
-                     autocomplete="postal-code">
+              <input name="postal_code" type="text" placeholder="ZIP or postal code"
+                autocomplete="postal-code">
             </label>
           </div>
 
           <!-- TERMS -->
           <div class="sync-divider"></div>
-
           <div class="sync-consent">
             <label class="sync-check">
-              <input type="checkbox"
-                     name="terms_and_conditions"
-                     value="accepted"
-                     required>
-
+              <input type="checkbox" name="terms_and_conditions"
+                value="accepted" required>
               <span>
-                I have verified that all previous refill
-                selections have been cleared and that only
-                the medications I am currently requesting
-                are selected. I understand that SYNC is not
-                responsible for charges incurred as a
-                result of incorrect or unintended refill
+                I have verified that all previous refill selections have been
+                cleared and that only the medications I am currently requesting
+                are selected. I understand that SYNC is not responsible for
+                charges incurred as a result of incorrect or unintended refill
                 requests submitted on this form.
               </span>
             </label>
@@ -818,54 +639,34 @@ body {
 
           <!-- SUBMIT -->
           <div class="sync-actions">
-
-            <button class="sync-btn"
-                    id="sync-rx-submit"
-                    type="submit">
+            <button class="sync-btn" id="sync-rx-submit" type="submit">
               SUBMIT REFILL REQUEST
             </button>
-
             <p class="sync-footer-note">
-              Submitting a request does not guarantee
-              a prescription refill.
+              Submitting a request does not guarantee a prescription refill.
             </p>
-
-            <div class="sync-status"
-                 id="sync-rx-status"
-                 role="alert"
-                 aria-live="polite"
-                 hidden></div>
-
+            <div class="sync-status" id="sync-rx-status"
+              role="alert" aria-live="polite" hidden></div>
           </div>
-
         </form>
       </div>
 
       <!-- SUCCESS -->
-      <section class="sync-confirmation"
-               id="sync-rx-confirmation"
-               role="status"
-               hidden>
-
+      <section class="sync-confirmation" id="sync-rx-confirmation"
+        role="status" hidden>
         <div class="sync-confirmation-mark">✓</div>
-
         <h2>Request received</h2>
-
         <p>
-          Thank you. Your prescription refill request
-          has been submitted. Our team will contact you
-          if we need any additional information.
+          Thank you. Your prescription refill request has been submitted.
+          Our team will contact you if we need any additional information.
         </p>
-
       </section>
-
     </div>
   </main>
 </div>
 
 <script>
 (function() {
-
   const root = document.getElementById('sync-rx-app');
 
   if (!root || root.dataset.initialized === 'true') {
@@ -874,9 +675,9 @@ body {
 
   root.dataset.initialized = 'true';
 
-  // EXISTING LEADCONNECTOR WEBHOOK
+  // GOHIGHLEVEL FINAL SUBMISSION WEBHOOK
   const SUBMISSION_ENDPOINT =
-    'https://services.leadconnectorhq.com/hooks/z85Y4tKRPRddv16dW0Gr/webhook-trigger/da558d64-5735-4228-abd1-6f6e9e4d1d7c';
+    'https://services.leadconnectorhq.com/hooks/z85Y4tKRPRddv16dW0Gr/webhook-trigger/9c87c35d-9ab8-457b-9e3e-b9cefd86cd32';
 
   const form = root.querySelector('#sync-rx-form');
   const status = root.querySelector('#sync-rx-status');
@@ -885,6 +686,7 @@ body {
   // Prevent future dates of birth
   const dob = form.elements.date_of_birth;
   const today = new Date();
+
   dob.max = new Date(
     today.getTime() - today.getTimezoneOffset() * 60000
   ).toISOString().slice(0, 10);
@@ -960,9 +762,7 @@ body {
         optionGroup.classList.add('sync-invalid-options');
 
         if (!firstInvalid) {
-          firstInvalid = optionGroup.querySelector(
-            'input[type="radio"]'
-          );
+          firstInvalid = optionGroup.querySelector('input[type="radio"]');
         }
       }
 
@@ -973,12 +773,7 @@ body {
 
     // Shipping address required only for shipping
     if (anyShipping) {
-      [
-        'address',
-        'city',
-        'state',
-        'postal_code'
-      ].forEach(name => {
+      ['address', 'city', 'state', 'postal_code'].forEach(name => {
         const field = form.elements[name];
 
         if (!field.value.trim()) {
@@ -991,25 +786,18 @@ body {
     if (!form.elements.terms_and_conditions.checked) {
       const el = form.elements.terms_and_conditions;
       invalid(el);
-
-      el.closest('.sync-check')
-        .classList.add('sync-invalid-options');
+      el.closest('.sync-check').classList.add('sync-invalid-options');
     }
 
     if (firstInvalid) {
-      showError(
-        'Please complete the highlighted required fields.'
-      );
+      showError('Please complete the highlighted required fields.');
 
       firstInvalid.scrollIntoView({
         behavior: 'smooth',
         block: 'center'
       });
 
-      firstInvalid.focus({
-        preventScroll: true
-      });
-
+      firstInvalid.focus({ preventScroll: true });
       return false;
     }
 
@@ -1024,7 +812,7 @@ body {
     if (!status.hidden) clearErrors();
   });
 
-  // SEND FORM DATA
+  // SEND FORM DATA ONLY ON FINAL SUBMISSION
   form.addEventListener('submit', async function(event) {
     event.preventDefault();
 
@@ -1106,7 +894,7 @@ body {
         submitted_at: new Date().toISOString()
       };
 
-      // POST TO LEADCONNECTOR
+      // POST FINAL SUBMISSION TO GOHIGHLEVEL
       const response = await fetch(SUBMISSION_ENDPOINT, {
         method: 'POST',
         headers: {
@@ -1139,7 +927,6 @@ body {
       button.textContent = 'SUBMIT REFILL REQUEST';
     }
   });
-
 })();
 </script>
 
